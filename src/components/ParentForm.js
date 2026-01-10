@@ -52,7 +52,7 @@ function ParentForm({ onNext }) {
     { id: "A3", title: "Interest in peers", text: "Is the child curious about other children and tries to initiate interaction?" },
     { id: "A4", title: "Showing / sharing experiences", text: "Does the child bring or show objects to others as a way of sharing an experience?" },
     { id: "A5", title: "Social smiling", text: "Does the child smile socially (in response to others, not just randomly)?" },
-    { id: "A6", title: "Overstimulation / sensory concerns", text: "Does the child become overly upset by everyday noises or sensory input?" },
+    { id: "A6", title: "Showing empathy", text: "If you or someone else in the family is visibly upset, does your child show signs of waning to comfort them?(e.g. stroking hair, hugging them)" },
   ];
 
   return (
